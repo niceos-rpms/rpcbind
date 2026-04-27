@@ -1,0 +1,165 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:rpcbind:rpcbind:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "libtirpc-devel",
+      "systemd-devel"
+    ],
+    "Provides": [
+      "portmap = 1.2.7-1"
+    ],
+    "Requires": [
+      "libtirpc",
+      "systemd"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/rpcbind@1.2.7-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "5661f4123e5959dfc5a939227a36f8ea86ca76a900c1880c6a2cdcac4ba6ec08",
+  "metadata_format": 2,
+  "package_dir": "rpcbind",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/rpcbind.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "rpcbind-1.2.7.tar.bz2",
+        "gost12": "255f2b9362991e9eca289e446e3bff7879226571e0b54ce6536068964721339a",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "rpcbind-1.2.7.tar.bz2",
+        "remote_url": "http://downloads.sourceforge.net/rpcbind/rpcbind-1.2.7.tar.bz2",
+        "sha256": "f6edf8cdf562aedd5d53b8bf93962d61623292bfc4d47eedd3f427d84d06f37e",
+        "size": 125792,
+        "token": "http://downloads.sourceforge.net/rpcbind/rpcbind-1.2.7.tar.bz2",
+        "wanted": "rpcbind-1.2.7.tar.bz2"
+      },
+      {
+        "dst_name": "rpcbind.service",
+        "gost12": "4fbf77b423be9f25caf7415cae8608ed7a1f7c3d6506de840a03843c2981514b",
+        "index": 1,
+        "kind": "Source",
+        "pool_path": "rpcbind.service",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/rpcbind/rpcbind.service",
+        "sha256": "d746db0a910f04c1a175f0e22ca5ac2c335d1b5e89d30c6dea9ec25de8421034",
+        "size": 230,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/rpcbind/rpcbind.service",
+        "wanted": "rpcbind.service"
+      },
+      {
+        "dst_name": "rpcbind.socket",
+        "gost12": "eaad78e398cabc5b1a99a146c5587a4c4e9372281f528879668e312b4c3d0d1f",
+        "index": 2,
+        "kind": "Source",
+        "pool_path": "rpcbind.socket",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/rpcbind/rpcbind.socket",
+        "sha256": "a6300d62826f275edb416e74e7601fd49f2708d60f9801f151137ab4ee4c0cb7",
+        "size": 132,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/rpcbind/rpcbind.socket",
+        "wanted": "rpcbind.socket"
+      },
+      {
+        "dst_name": "rpcbind.sysconfig",
+        "gost12": "d21a78189e9f444dfcc8347c0e6bffb0568efff4ebe28eba25420e4f1a439ca4",
+        "index": 3,
+        "kind": "Source",
+        "pool_path": "rpcbind.sysconfig",
+        "remote_url": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/rpcbind/rpcbind.sysconfig",
+        "sha256": "85a9d23df0bdbdd10076bb5732fb6ebca1aaaddac9ce96f05216453c7bfe486d",
+        "size": 77,
+        "token": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/rpcbind/rpcbind.sysconfig",
+        "wanted": "rpcbind.sysconfig"
+      },
+      {
+        "dst_name": "rpcbind.sysusers.conf",
+        "gost12": "0a896c68397873a4d218803ee2e169cf24d01b414342cefac178f59772a7a450",
+        "index": 4,
+        "kind": "Source",
+        "pool_path": "rpcbind.sysusers.conf",
+        "remote_url": null,
+        "sha256": "25aa212d0672e0abbb259c2e857e1fcd7dc053b749da59a7838bb1bcc5870d34",
+        "size": 49,
+        "token": "rpcbind.sysusers.conf",
+        "wanted": "rpcbind.sysusers.conf"
+      },
+      {
+        "dst_name": "rpcbind-1.2.7-vulnerability_fixes-1.patch",
+        "gost12": "b59a411bc0c2cc0cb877fd9ff9f95bb8d3c8dbd3289646d34547670c0c29ffdc",
+        "index": 0,
+        "kind": "Patch",
+        "pool_path": "rpcbind-1.2.7-vulnerability_fixes-1.patch",
+        "remote_url": "https://www.linuxfromscratch.org/patches/blfs/12.2/rpcbind-1.2.7-vulnerability_fixes-1.patch",
+        "sha256": "17a15acdabcf2bfc648af9197bbae8d1bcc1e22215b3d5cf9ff60533bf6522e4",
+        "size": 938,
+        "token": "https://www.linuxfromscratch.org/patches/blfs/12.2/rpcbind-1.2.7-vulnerability_fixes-1.patch",
+        "wanted": "rpcbind-1.2.7-vulnerability_fixes-1.patch"
+      }
+    ],
+    "patches_total": 1,
+    "sources_total": 5,
+    "total": 6
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.2.7-1",
+    "gost12": "b6571b1e766f2fdfdecef2532f07f6037a7e8ff976621cd1808e77f09b970c5f",
+    "license": "BSD",
+    "name_tag": "rpcbind",
+    "preprocessed_sha256": "f0d5aa27b07ea800bfe6aac6f1753b3761ecdde5bd58d4cb4b1b9539e9108385",
+    "release": "1",
+    "sha256": "f232e1882ed129152d75305c8beaff8be541fc351ab9c5861e6f9d79f1140651",
+    "summary": "rpcbind - server for converting RPC program numbers into universal addresses",
+    "url": "http://nfsv4.bullopensource.org",
+    "version": "1.2.7"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "downloads.sourceforge.net",
+      "nfsv4.bullopensource.org",
+      "raw.githubusercontent.com",
+      "www.linuxfromscratch.org"
+    ]
+  }
+}

@@ -1,0 +1,258 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://nfsv4.bullopensource.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD"
+          }
+        }
+      ],
+      "name": "rpcbind",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "rpcbind"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.2.7-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "f232e1882ed129152d75305c8beaff8be541fc351ab9c5861e6f9d79f1140651"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5661f4123e5959dfc5a939227a36f8ea86ca76a900c1880c6a2cdcac4ba6ec08"
+        }
+      ],
+      "purl": "pkg:rpm/rpcbind@1.2.7-1",
+      "type": "library",
+      "version": "1.2.7-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f6edf8cdf562aedd5d53b8bf93962d61623292bfc4d47eedd3f427d84d06f37e"
+        }
+      ],
+      "name": "rpcbind-1.2.7.tar.bz2",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "http://downloads.sourceforge.net/rpcbind/rpcbind-1.2.7.tar.bz2"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "rpcbind-1.2.7.tar.bz2"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d746db0a910f04c1a175f0e22ca5ac2c335d1b5e89d30c6dea9ec25de8421034"
+        }
+      ],
+      "name": "rpcbind.service",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/rpcbind/rpcbind.service"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "rpcbind.service"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a6300d62826f275edb416e74e7601fd49f2708d60f9801f151137ab4ee4c0cb7"
+        }
+      ],
+      "name": "rpcbind.socket",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/rpcbind/rpcbind.socket"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "rpcbind.socket"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "85a9d23df0bdbdd10076bb5732fb6ebca1aaaddac9ce96f05216453c7bfe486d"
+        }
+      ],
+      "name": "rpcbind.sysconfig",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "3"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://raw.githubusercontent.com/vmware/photon/refs/heads/master/SPECS/rpcbind/rpcbind.sysconfig"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "rpcbind.sysconfig"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "25aa212d0672e0abbb259c2e857e1fcd7dc053b749da59a7838bb1bcc5870d34"
+        }
+      ],
+      "name": "rpcbind.sysusers.conf",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "4"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "rpcbind.sysusers.conf"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "rpcbind.sysusers.conf"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "17a15acdabcf2bfc648af9197bbae8d1bcc1e22215b3d5cf9ff60533bf6522e4"
+        }
+      ],
+      "name": "rpcbind-1.2.7-vulnerability_fixes-1.patch",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Patch"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://www.linuxfromscratch.org/patches/blfs/12.2/rpcbind-1.2.7-vulnerability_fixes-1.patch"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "rpcbind-1.2.7-vulnerability_fixes-1.patch"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://nfsv4.bullopensource.org"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD"
+          }
+        }
+      ],
+      "name": "rpcbind",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "rpcbind"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.2.7-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "f232e1882ed129152d75305c8beaff8be541fc351ab9c5861e6f9d79f1140651"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "5661f4123e5959dfc5a939227a36f8ea86ca76a900c1880c6a2cdcac4ba6ec08"
+        }
+      ],
+      "purl": "pkg:rpm/rpcbind@1.2.7-1",
+      "type": "library",
+      "version": "1.2.7-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
